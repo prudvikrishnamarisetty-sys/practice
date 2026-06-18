@@ -1,0 +1,40 @@
+# words = ["banana", "apple", "cherry"]
+# result = sorted(words, key=lambda w: w[-1])
+# print(result)
+
+
+# d = {"apple": 100, "banana": 40, "cherry": 150}
+# result = sorted(d.items(), key=lambda item: item[1])
+# print(result)
+
+
+# from functools import reduce
+
+# nums = [5, 10, 15, 20, 25, 30]
+
+# all= reduce(
+#     lambda a, b: a + b,
+#     filter(lambda x: x % 5 == 0,map(lambda x: x**2, nums)))
+# print(all)
+
+
+# nums=[[1,2],[3,4],[5,6]]
+# result=list(map(lambda x: x.append(10),nums))
+# print("result:",result)
+# print("nums:",nums)
+
+
+
+n = int(input())
+a = True
+c = 0
+if n < 0:
+    print("Invalid Input")
+else:
+    while(c < n):
+        for i in range(1, n+1):
+            if i % n == 2 and i > 1:  # this is only true when i == n
+                a = False
+                c += 1
+        if a == False:
+            print(i) 
